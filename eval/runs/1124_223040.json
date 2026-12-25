@@ -1,0 +1,4002 @@
+{
+ "report": {
+  "time": "2026-11-24 22:30",
+  "mock": false,
+  "model": "qwen4-max",
+  "n": 30,
+  "note": "修复5项：重启续跑/OCR年龄/文本框/证书待核实/防藏指令(提示词第8条)",
+  "run1_sec": 29.3,
+  "run1": {
+   "done": 30,
+   "failed": 0,
+   "quote_found": 1.0,
+   "quotes": 245,
+   "item_acc": 0.9593,
+   "pairwise_vs_truth": 0.9885,
+   "tier_exact_vs_truth": 1.0,
+   "confusion": {
+    "符合": {
+     "符合": 120,
+     "部分符合": 0,
+     "不符合": 0,
+     "未提及": 0
+    },
+    "未提及": {
+     "符合": 0,
+     "部分符合": 4,
+     "不符合": 3,
+     "未提及": 58
+    },
+    "部分符合": {
+     "符合": 2,
+     "部分符合": 70,
+     "不符合": 0,
+     "未提及": 0
+    },
+    "不符合": {
+     "符合": 0,
+     "部分符合": 1,
+     "不符合": 11,
+     "未提及": 1
+    }
+   }
+  },
+  "usage": {
+   "calls": 30,
+   "failures": 0,
+   "prompt_tokens": 42212,
+   "completion_tokens": 38799
+  }
+ },
+ "run1": {
+  "cand15.png": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2010.09 - 2017.06 重庆邮电大学 软件工程 硕士",
+        "found": true,
+        "start": 74,
+        "end": 106
+       }
+      ],
+      "reason": "硕士学历，软件工程专业属计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2020.10 - 2023.10 某城商行科技子公司 Java 开发工程师",
+        "found": true,
+        "start": 229,
+        "end": 267
+       },
+       {
+        "text": "2023.11 - 至今 某医疗 SaaS 公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 112,
+        "end": 150
+       }
+      ],
+      "reason": "3年1月+3年（至2026.11）=6年1月Java后端正式经验，≥3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "熟悉 Dubbo 分布式服务框架",
+        "found": true,
+        "start": 337,
+        "end": 353
+       }
+      ],
+      "reason": "仅技能清单写熟悉Dubbo，无Spring Boot/Cloud项目描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "对审批表进行索引优化与慢 SQL 治理,核心查询耗时从 800ms 降到 60ms",
+        "found": true,
+        "start": 152,
+        "end": 193
+       }
+      ],
+      "reason": "工作中做索引优化与慢SQL治理，有具体耗时改善数据。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "优化审批查询接口,支撑日均 5000 万次调用,P99 延迟<50ms",
+        "found": true,
+        "start": 269,
+        "end": 304
+       }
+      ],
+      "reason": "本人优化接口，日均5000万调用、P99<50ms，量化明确。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 195,
+        "end": 228
+       }
+      ],
+      "reason": "项目中用Kafka搭建数据同步链路，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为医疗SaaS与银行科技，未提及电商零售业务。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "未写担任组长、技术负责人或带人、指导新人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与项目均未出现Docker/Kubernetes等云原生技术。"
+     }
+    ],
+    "summary": "软件工程硕士，约6年Java后端经验，有SQL优化、Kafka及高流量接口实践；微服务仅Dubbo，电商、带队、云原生未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.913,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 5,
+     "部分符合": 1,
+     "不符合": 0,
+     "未提及": 3
+    }
+   }
+  },
+  "cand11.png": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2017.09- 2021.06 杭州电子科技大学 计算机科学与技术 本科",
+        "found": true,
+        "start": 75,
+        "end": 112
+       }
+      ],
+      "reason": "本科学历，专业为计算机科学与技术，属计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 118,
+        "end": 149
+       }
+      ],
+      "reason": "2024.11至2026.11计2年，实习3个月不计入，满2年不满3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现 Spring Boot/Spring Cloud 或其他微服务框架。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成运单模块的数据存储与读写",
+        "found": true,
+        "start": 151,
+        "end": 182
+       }
+      ],
+      "reason": "仅写使用 MySQL/Redis 存储读写，无优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "未提及高并发、大流量场景或任何量化流量指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未提及 Kafka/RocketMQ/RabbitMQ 等消息队列。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅写物流科技公司及交易组，未写明电商或零售行业。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领6人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 252,
+        "end": 280
+       }
+      ],
+      "reason": "担任技术负责人并带领6人团队，超过3人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与经历中未出现 Docker/K8s，仅泛泛关注云计算。"
+     }
+    ],
+    "summary": "计算机本科，Java 后端约2年，有6人团队负责人经历；微服务、消息队列、高并发及云原生均未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.4078,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 2,
+     "部分符合": 2,
+     "不符合": 0,
+     "未提及": 5
+    }
+   }
+  },
+  "cand12.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2013.09 - 2017.06 山东大学 数据科学与大数据技术 本科",
+        "found": true,
+        "start": 90,
+        "end": 126
+       }
+      ],
+      "reason": "本科学历，数据科学与大数据技术属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.05 - 2025.03 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 393,
+        "end": 429
+       },
+       {
+        "text": "2026.01 - 至今 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 132,
+        "end": 163
+       }
+      ],
+      "reason": "10+10+10=30个月约2.5年Java后端，满2年不足3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Spring Cloud Alibaba 搭建审批中心微服务,拆分为 6 个服务",
+        "found": true,
+        "start": 166,
+        "end": 209
+       }
+      ],
+      "reason": "工作中用Spring Cloud Alibaba拆分微服务，有具体项目描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "对审批表进行索引优化与慢 SQL 治理,核心查询耗时从 800ms 降到 60ms",
+        "found": true,
+        "start": 229,
+        "end": 270
+       }
+      ],
+      "reason": "有索引优化与慢SQL治理的具体工作及量化结果。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 371,
+        "end": 392
+       }
+      ],
+      "reason": "提及并发场景与性能排查，但无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 539,
+        "end": 563
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无项目中使用描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为在线教育与物流科技公司，未见电商零售业务。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "负责业务模块的需求分析、接口开发与线上问题排查",
+        "found": true,
+        "start": 432,
+        "end": 455
+       }
+      ],
+      "reason": "负责业务模块开发，但未写明带团队或指导新人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 273,
+        "end": 331
+       }
+      ],
+      "reason": "工作中用Docker/K8s容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "计算机类本科，Java后端约2.5年，微服务、SQL优化、K8s有实践；并发无量化，MQ仅了解，无电商经历。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.7991,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 4,
+     "部分符合": 4,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand10.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2004.09 - 2008.06 南京邮电大学",
+        "found": true,
+        "start": 447,
+        "end": 471
+       },
+       {
+        "text": "通信工程 本科",
+        "found": true,
+        "start": 472,
+        "end": 479
+       }
+      ],
+      "reason": "本科学历，专业为通信工程，属非计算机类理工科。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2026.01 - 至今 某制造业集团信息中心 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 41
+       },
+       {
+        "text": "2025.02 - 2025.12 某医疗 SaaS 公司 Java 开发工程师",
+        "found": true,
+        "start": 153,
+        "end": 193
+       }
+      ],
+      "reason": "11+11+11=33个月（2024.02-12、2025.02-12、2026.01-11），约2年9个月，不满3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Spring Cloud Alibaba 搭建运单中心微服务,拆分为 6 个服务并接入 Nacos",
+        "found": true,
+        "start": 196,
+        "end": 248
+       }
+      ],
+      "reason": "工作中用 Spring Cloud Alibaba 拆分微服务并接入 Nacos，有具体描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "对运单表进行索引优化与慢 SQL 治理,核心查询耗时从 800ms 降到 60ms",
+        "found": true,
+        "start": 44,
+        "end": 85
+       }
+      ],
+      "reason": "有索引优化与慢 SQL 治理的具体工作及量化效果。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2 万,日订单量 200 万+",
+        "found": true,
+        "start": 88,
+        "end": 130
+       }
+      ],
+      "reason": "本人负责大促压测扩容，峰值 QPS 3.2 万、日订单 200 万+，指标量化。"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历技能与项目均未出现 Kafka/RocketMQ/RabbitMQ 等消息队列。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "任职单位为制造业、医疗 SaaS、银行科技，未写明电商零售行业或业务线。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "作为小组长带领 4 名开发完成系统重构",
+        "found": true,
+        "start": 133,
+        "end": 152
+       }
+      ],
+      "reason": "担任小组长并带领 4 名开发，超过 3 人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能清单与工作经历均未提及 Docker/Kubernetes。"
+     }
+    ],
+    "summary": "通信工程本科，Java 后端约2年9个月，有微服务、SQL优化、高并发及带4人团队经历；消息队列、云原生、电商行业未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.7339,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 4,
+     "部分符合": 2,
+     "不符合": 0,
+     "未提及": 3
+    }
+   }
+  },
+  "cand02.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2015.09 - 2019.06 重庆邮电大学 电子信息工程 本科",
+        "found": true,
+        "start": 90,
+        "end": 124
+       }
+      ],
+      "reason": "本科学历，但电子信息工程属非计算机类理工科专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2026.05 - 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 161
+       },
+       {
+        "text": "2023.11 - 2026.05 某电商代运营公司 前端开发工程师",
+        "found": true,
+        "start": 207,
+        "end": 241
+       }
+      ],
+      "reason": "Java后端2026.05至2026.11约0.5年，前2.5年为前端，不足2年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现 Spring Boot/Spring Cloud 或其他微服务框架。"
+     },
+     {
+      "id": "c4",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅写熟悉 Oracle，未提及 MySQL、Redis 及优化或缓存设计。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2 万,日订单量 200 万+",
+        "found": true,
+        "start": 164,
+        "end": 206
+       }
+      ],
+      "reason": "本人负责大促压测扩容，有 QPS 与日订单量量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ 实现订单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 261,
+        "end": 298
+       }
+      ],
+      "reason": "工作中使用 RocketMQ 做异步通知与削峰，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2026.05 - 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 161
+       },
+       {
+        "text": "2023.11 - 2026.05 某电商代运营公司 前端开发工程师",
+        "found": true,
+        "start": 207,
+        "end": 241
+       }
+      ],
+      "reason": "生鲜电商与电商代运营公司均为正式工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未写明带团队、技术负责人或指导新人经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 345,
+        "end": 359
+       }
+      ],
+      "reason": "仅技能清单写了解 Docker，无工作中部署运维描述。"
+     }
+    ],
+    "summary": "电商行业背景，有高并发量化战绩与 RocketMQ 实战，但 Java 后端仅约半年，Spring 与 MySQL/Redis 未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.4663,
+    "must_fail": [
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 3,
+     "部分符合": 2,
+     "不符合": 1,
+     "未提及": 3
+    }
+   }
+  },
+  "cand25.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "西安电子科技大学",
+        "found": true,
+        "start": 541,
+        "end": 549
+       },
+       {
+        "text": "软件工程 本科",
+        "found": true,
+        "start": 550,
+        "end": 557
+       }
+      ],
+      "reason": "本科学历，软件工程专业属计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.01 - 2025.05 某医疗 SaaS 公司 Java 开发工程师",
+        "found": true,
+        "start": 211,
+        "end": 251
+       },
+       {
+        "text": "2025.07 - 至今 某政务信息化服务商 高级 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 43
+       }
+      ],
+      "reason": "三段Java岗各16个月，16+16+16=48个月=4年≥3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发课程服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 46,
+        "end": 95
+       }
+      ],
+      "reason": "工作中用Spring Boot开发服务并做服务拆分与Feign治理。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成课程模块的数据存储与读写",
+        "found": true,
+        "start": 98,
+        "end": 129
+       },
+       {
+        "text": "熟悉 MySQL、Redis",
+        "found": true,
+        "start": 628,
+        "end": 642
+       }
+      ],
+      "reason": "仅写MySQL/Redis存储读写与熟悉，无优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2 万,日订单量 200 万+",
+        "found": true,
+        "start": 254,
+        "end": 296
+       }
+      ],
+      "reason": "本人负责大促压测扩容，有QPS3.2万、日单200万量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 299,
+        "end": 332
+       }
+      ],
+      "reason": "项目中用Kafka搭建数据同步链路，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为政务信息化与医疗SaaS，未写明电商或零售行业。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "指导 2 名新入职同事熟悉业务代码",
+        "found": true,
+        "start": 132,
+        "end": 149
+       }
+      ],
+      "reason": "仅指导2名新人，未见组长或技术负责人任职。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 152,
+        "end": 210
+       }
+      ],
+      "reason": "工作中用Docker/K8s容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "软件工程本科、4年Java后端，Spring Boot、Kafka、高并发与云原生均达标，缺SQL优化及电商行业经历。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.9948,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 6,
+     "部分符合": 2,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand06.docx": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2017.09 - 2021.06 深圳大学 网络工程 本科",
+        "found": true,
+        "start": 90,
+        "end": 120
+       }
+      ],
+      "reason": "本科学历，网络工程属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2021.10 - 2023.06 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 460,
+        "end": 496
+       },
+       {
+        "text": "2025.03 - 至今 某连锁零售集团电商事业部 高级 Java 开发工程师",
+        "found": true,
+        "start": 126,
+        "end": 165
+       }
+      ],
+      "reason": "20+20+20=60个月约5年正式Java后端经历，≥3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Spring Cloud Alibaba 搭建订单中心微服务,拆分为 6 个服务并接入 Nacos 注册与配置中心",
+        "found": true,
+        "start": 168,
+        "end": 228
+       }
+      ],
+      "reason": "工作中用Spring Cloud Alibaba拆分微服务并接入Nacos，描述具体。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成订单模块的数据存储与读写",
+        "found": true,
+        "start": 231,
+        "end": 262
+       }
+      ],
+      "reason": "仅写MySQL/Redis存储读写，无SQL优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未提及高并发、大流量场景或任何量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 265,
+        "end": 298
+       }
+      ],
+      "reason": "项目中用Kafka搭建数据同步链路，用途明确。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2025.03 - 至今 某连锁零售集团电商事业部 高级 Java 开发工程师",
+        "found": true,
+        "start": 126,
+        "end": 165
+       }
+      ],
+      "reason": "在连锁零售集团电商事业部有正式任职经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领 6 人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 301,
+        "end": 331
+       }
+      ],
+      "reason": "任交易组技术负责人并带领6人团队，超过3人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 334,
+        "end": 392
+       }
+      ],
+      "reason": "工作中用Docker/K8s容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "本科网络工程、约5年Java后端，微服务/Kafka/云原生及带队经验齐备，缺SQL优化与高并发量化描述。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.9109,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 7,
+     "部分符合": 1,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand27.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2010.09 - 2017.06 浙江工业大学 数据科学与大数据技术 硕士",
+        "found": true,
+        "start": 90,
+        "end": 128
+       }
+      ],
+      "reason": "硕士学历，数据科学与大数据技术属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.05 - 2025.08 某制造业集团信息中心 Java 开发工程师",
+        "found": true,
+        "start": 228,
+        "end": 267
+       },
+       {
+        "text": "2025.08 - 至今 某跨境电商公司 Java 开发工程师",
+        "found": true,
+        "start": 134,
+        "end": 165
+       }
+      ],
+      "reason": "15个月+15个月(至2026.11)=30个月≈2.5年Java后端，不满3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Spring Boot、Spring Cloud",
+        "found": true,
+        "start": 340,
+        "end": 367
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无项目中使用描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历只写熟悉Oracle，未提及MySQL、Redis及优化或缓存设计。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "优化订单查询接口,支撑日均 5000 万次调用,P99 延迟 < 50ms",
+        "found": true,
+        "start": 168,
+        "end": 205
+       }
+      ],
+      "reason": "本人优化接口，日均5000万调用、P99<50ms，有量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ 实现订单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 270,
+        "end": 307
+       }
+      ],
+      "reason": "项目中用RocketMQ做异步通知与削峰，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2025.08 - 至今 某跨境电商公司 Java 开发工程师",
+        "found": true,
+        "start": 134,
+        "end": 165
+       }
+      ],
+      "reason": "在跨境电商公司有正式Java开发工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "作为小组长带领 4 名开发完成系统重构",
+        "found": true,
+        "start": 208,
+        "end": 227
+       }
+      ],
+      "reason": "任小组长带领4名开发，超过3人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 382,
+        "end": 396
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无工作中部署运维描述。"
+     }
+    ],
+    "summary": "计算机类硕士，Java后端约2.5年，有电商高并发优化、RocketMQ及带4人小组经历；微服务与Docker仅技能级，未提MySQL/Redis。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.8089,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 5,
+     "部分符合": 3,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand17.png": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2007.09- 2010.06 江西财经职业学院 工商管理 大专",
+        "found": true,
+        "start": 75,
+        "end": 108
+       }
+      ],
+      "reason": "最高学历为大专且专业为工商管理，非计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2025.05- 至今 某医疗 SaaS 公司 Java 开发工程师",
+        "found": true,
+        "start": 114,
+        "end": 148
+       },
+       {
+        "text": "2022.11 - 2025.05 某软件外包公司 软件测试工程师",
+        "found": true,
+        "start": 177,
+        "end": 210
+       }
+      ],
+      "reason": "Java开发2025.05至2026.11约1.5年，此前2.5年为测试岗，不足2年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现Spring Boot/Spring Cloud或其他微服务框架内容。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成审批模块的数据存储与读写",
+        "found": true,
+        "start": 233,
+        "end": 264
+       }
+      ],
+      "reason": "仅写MySQL/Redis数据存储读写，无SQL优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "负责公司内部 OA 审批系统开发,使用人数约200人",
+        "found": true,
+        "start": 150,
+        "end": 176
+       }
+      ],
+      "reason": "唯一开发项目为约200人使用的内部OA系统，无高并发场景。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 330,
+        "end": 354
+       }
+      ],
+      "reason": "仅在技能清单写了解Kafka、RabbitMQ，无项目使用描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为医疗SaaS与软件外包，未提及电商或零售业务。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "指导 2名新入职同事熟悉业务代码",
+        "found": true,
+        "start": 267,
+        "end": 283
+       }
+      ],
+      "reason": "指导过2名新同事，未担任组长或技术负责人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未提及Docker/Kubernetes的使用或技能。"
+     }
+    ],
+    "summary": "大专工商管理学历，Java开发约1.5年，仅有200人内部OA项目，无微服务、高并发及云原生经验。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.1604,
+    "must_fail": [
+     "本科及以上学历，计算机相关专业",
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 0,
+     "部分符合": 3,
+     "不符合": 3,
+     "未提及": 3
+    }
+   }
+  },
+  "cand01.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "自动化 本科",
+        "found": true,
+        "start": 460,
+        "end": 466
+       }
+      ],
+      "reason": "本科学历但专业为自动化，属非计算机类理工科。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.05 - 2025.08 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 186,
+        "end": 222
+       },
+       {
+        "text": "2025.08 - 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 38
+       }
+      ],
+      "reason": "15个月+15个月=30个月约2.5年Java后端，不满3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发订单服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 41,
+        "end": 90
+       }
+      ],
+      "reason": "工作项目中用Spring Boot开发服务并做服务拆分治理。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成订单模块的数据存储与读写",
+        "found": true,
+        "start": 93,
+        "end": 124
+       }
+      ],
+      "reason": "仅写使用MySQL/Redis存储读写，无优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2 万,日订单量 200 万+",
+        "found": true,
+        "start": 225,
+        "end": 267
+       }
+      ],
+      "reason": "本人负责压测扩容，有QPS3.2万、日订单200万量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ 实现订单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 270,
+        "end": 307
+       }
+      ],
+      "reason": "项目中用RocketMQ做异步通知削峰并处理积压。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2025.08 - 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 38
+       }
+      ],
+      "reason": "在生鲜电商公司有正式Java开发工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 68,
+        "end": 90
+       }
+      ],
+      "reason": "未提带团队或指导新人，仅写明负责服务拆分等模块工作。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 127,
+        "end": 185
+       }
+      ],
+      "reason": "工作中用Docker/K8s容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "自动化本科，约2.5年Java后端，具备微服务、高并发、MQ与云原生实践，缺SQL优化及带队经历。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.8591,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 5,
+     "部分符合": 4,
+     "不符合": 0,
+     "未提及": 0
+    }
+   }
+  },
+  "cand05.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2008.09 - 2012.06 合肥工业大学 数据科学与大数据技术 本科",
+        "found": true,
+        "start": 90,
+        "end": 128
+       }
+      ],
+      "reason": "本科学历，数据科学与大数据技术属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.04 - 2024.06 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 405,
+        "end": 441
+       },
+       {
+        "text": "2025.09 - 至今 某制造业集团信息中心 Java 开发工程师",
+        "found": true,
+        "start": 134,
+        "end": 168
+       }
+      ],
+      "reason": "2023.04起三段Java后端连续：14+14+14=42个月，约3.5年，≥3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发工单服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 171,
+        "end": 220
+       }
+      ],
+      "reason": "工作中用Spring Boot开发服务并做服务拆分与调用治理，描述具体。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "主导工单库分库分表(ShardingSphere,16 库 64 表)方案落地",
+        "found": true,
+        "start": 223,
+        "end": 262
+       }
+      ],
+      "reason": "主导分库分表方案落地，属数据库优化的具体工作描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "优化工单查询接口,支撑日均 5000 万次调用,P99 延迟 < 50ms",
+        "found": true,
+        "start": 265,
+        "end": 302
+       }
+      ],
+      "reason": "本人优化接口，日均5000万调用、P99<50ms，量化高流量场景。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 305,
+        "end": 338
+       }
+      ],
+      "reason": "项目中用Kafka搭建数据同步链路，用途描述具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为制造业与在线教育，未提及电商或零售业务。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "主导工单库分库分表(ShardingSphere,16 库 64 表)方案落地",
+        "found": true,
+        "start": 223,
+        "end": 262
+       }
+      ],
+      "reason": "主导技术方案落地属负责模块，未见带团队或负责人头衔。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "全文未出现Docker、Kubernetes或云原生相关内容。"
+     }
+    ],
+    "summary": "计算机类本科、约3.5年Java后端，Spring Boot、分库分表、高流量优化与Kafka均有项目描述；电商、云原生未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 1.03,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 6,
+     "部分符合": 1,
+     "不符合": 0,
+     "未提及": 2
+    }
+   }
+  },
+  "cand04.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2012.09 - 2016.06 重庆邮电大学 自动化 本科",
+        "found": true,
+        "start": 90,
+        "end": 121
+       }
+      ],
+      "reason": "本科学历，但专业为自动化，属非计算机类理工科。"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2025.11 - 至今 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 127,
+        "end": 158
+       },
+       {
+        "text": "2023.05 - 2025.11 某电商代运营公司 前端开发工程师",
+        "found": true,
+        "start": 233,
+        "end": 267
+       }
+      ],
+      "reason": "Java后端2025.11至2026.11约1年，前一段为前端，实习不计，不足2年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历全文未出现 Spring Boot/Spring Cloud 或其他微服务框架。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成运单模块的数据存储与读写",
+        "found": true,
+        "start": 161,
+        "end": 192
+       }
+      ],
+      "reason": "仅写使用MySQL、Redis做存储读写，无优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 287,
+        "end": 308
+       }
+      ],
+      "reason": "提到并发访问与性能排查，但无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ 实现运单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 195,
+        "end": 232
+       }
+      ],
+      "reason": "项目中用RocketMQ做异步通知与削峰，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.05 - 2025.11 某电商代运营公司 前端开发工程师",
+        "found": true,
+        "start": 233,
+        "end": 267
+       }
+      ],
+      "reason": "在电商代运营公司有约2年半正式工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "未写明带团队、任技术负责人或指导新人的经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与项目中均未出现 Docker/Kubernetes 等云原生技术。"
+     }
+    ],
+    "summary": "自动化本科，Java后端约1年、前端2年半，有RocketMQ与电商行业经历，微服务与云原生未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.4296,
+    "must_fail": [
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 2,
+     "部分符合": 3,
+     "不符合": 1,
+     "未提及": 3
+    }
+   }
+  },
+  "cand18.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2012.09 - 2019.06 长沙学院 网络工程 硕士",
+        "found": true,
+        "start": 90,
+        "end": 120
+       }
+      ],
+      "reason": "硕士学历，网络工程属计算机类专业"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2025.11 - 至今 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 126,
+        "end": 157
+       },
+       {
+        "text": "2023.05 - 2025.11 某软件外包公司 软件测试工程师",
+        "found": true,
+        "start": 184,
+        "end": 217
+       }
+      ],
+      "reason": "Java后端2025.11至2026.11共1年，此前2.5年为测试岗，不足2年"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现Spring Boot/Cloud或其他微服务框架"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成工单模块的数据存储与读写",
+        "found": true,
+        "start": 241,
+        "end": 272
+       }
+      ],
+      "reason": "仅写MySQL/Redis存储读写，无SQL优化或缓存设计描述"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 275,
+        "end": 296
+       }
+      ],
+      "reason": "提到并发访问与性能排查，但无QPS等量化指标"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未提及Kafka/RocketMQ/RabbitMQ等消息队列"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为在线教育与软件外包，未写明电商零售业务"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领 6 人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 299,
+        "end": 329
+       }
+      ],
+      "reason": "任交易组技术负责人并带领6人团队，超过3人"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与经历中均未出现Docker/Kubernetes"
+     }
+    ],
+    "summary": "网络工程硕士，Java后端仅1年、原为测试岗；有MySQL/Redis使用及6人团队管理经历，微服务与消息队列未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.3861,
+    "must_fail": [
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 2,
+     "部分符合": 2,
+     "不符合": 1,
+     "未提及": 4
+    }
+   }
+  },
+  "cand07.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2011.09 - 2015.06 华中科技大学 自动化 本科",
+        "found": true,
+        "start": 90,
+        "end": 121
+       }
+      ],
+      "reason": "本科学历，但自动化属非计算机类理工科专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某生鲜电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 127,
+        "end": 161
+       },
+       {
+        "text": "2022.09 - 2024.09 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 287,
+        "end": 323
+       }
+      ],
+      "reason": "2年(2022.09-2024.09)+2年(2024.11-2026.11)=4年Java后端。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Spring Boot、Spring Cloud",
+        "found": true,
+        "start": 396,
+        "end": 423
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无项目中使用描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "对订单表进行索引优化与慢 SQL 治理,核心查询耗时从 800ms 降到 60ms",
+        "found": true,
+        "start": 164,
+        "end": 205
+       }
+      ],
+      "reason": "有索引优化与慢SQL治理的具体工作及量化效果。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "优化订单查询接口,支撑日均 5000 万次调用,P99 延迟 < 50ms",
+        "found": true,
+        "start": 326,
+        "end": 363
+       }
+      ],
+      "reason": "本人优化接口，日均5000万调用有量化高流量指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 439,
+        "end": 463
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无项目用途描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某生鲜电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 127,
+        "end": 161
+       }
+      ],
+      "reason": "在生鲜电商公司有正式工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "指导 2 名新入职同事熟悉业务代码",
+        "found": true,
+        "start": 208,
+        "end": 225
+       }
+      ],
+      "reason": "指导2名新人，未担任组长或带3人以上团队。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 228,
+        "end": 286
+       }
+      ],
+      "reason": "工作中用Docker/K8s容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "4年Java后端经验，有SQL优化、高流量接口与容器化实践；自动化本科，Spring与MQ仅技能罗列。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.8809,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 5,
+     "部分符合": 4,
+     "不符合": 0,
+     "未提及": 0
+    }
+   }
+  },
+  "cand21.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "通信工程 本科",
+        "found": true,
+        "start": 276,
+        "end": 283
+       }
+      ],
+      "reason": "本科学历但专业为通信工程，属非计算机类理工科。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 38
+       }
+      ],
+      "reason": "2024.11至2026.11计2年Java后端，满2年不满3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "熟悉 Dubbo 分布式服务框架",
+        "found": true,
+        "start": 318,
+        "end": 334
+       }
+      ],
+      "reason": "未提Spring Boot/Cloud，仅技能清单列Dubbo，无项目描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "主导订单库分库分表(ShardingSphere,16 库 64 表)方案落地",
+        "found": true,
+        "start": 41,
+        "end": 80
+       }
+      ],
+      "reason": "工作中主导订单库分库分表落地，属具体设计类描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "参与公司 618、双 11 大促保障值班",
+        "found": true,
+        "start": 83,
+        "end": 103
+       }
+      ],
+      "reason": "提到大促保障值班，但无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现任何消息队列相关内容。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 38
+       }
+      ],
+      "reason": "在生鲜电商公司有正式Java开发工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "作为小组长带领 4 名开发完成系统重构",
+        "found": true,
+        "start": 106,
+        "end": 125
+       }
+      ],
+      "reason": "担任小组长并带领4名开发，超过3人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 350,
+        "end": 364
+       }
+      ],
+      "reason": "仅技能清单写了解Docker，无工作使用描述。"
+     }
+    ],
+    "summary": "通信工程本科、2年电商Java后端经验，有分库分表及带4人团队经历，未提微服务框架与消息队列。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.635,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 3,
+     "部分符合": 5,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand26.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2011.09 - 2018.06 重庆邮电大学 网络工程 硕士",
+        "found": true,
+        "start": 76,
+        "end": 108
+       }
+      ],
+      "reason": "硕士学历，网络工程属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某在线教育公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 114,
+        "end": 148
+       },
+       {
+        "text": "2020.07- 2022.07 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 367,
+        "end": 402
+       }
+      ],
+      "reason": "2年(20.07-22.07)+2年(22.09-24.09)+2年(24.11-26.11)=6年Java后端。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发账户服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 287,
+        "end": 336
+       }
+      ],
+      "reason": "项目中用Spring Boot开发服务并做拆分与调用治理。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "设计账户详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到97%",
+        "found": true,
+        "start": 150,
+        "end": 189
+       }
+      ],
+      "reason": "有Redis多级缓存设计并解决击穿，命中率97%。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 191,
+        "end": 212
+       }
+      ],
+      "reason": "仅称有一定并发量并参与排查，无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 214,
+        "end": 247
+       }
+      ],
+      "reason": "项目中用Kafka搭建数据同步链路，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "经历为在线教育、政务、物流，未写明电商零售经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领6人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 338,
+        "end": 366
+       }
+      ],
+      "reason": "任交易组技术负责人，带领6人团队。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 511,
+        "end": 525
+       }
+      ],
+      "reason": "仅技能清单写了解Docker，无工作使用描述。"
+     }
+    ],
+    "summary": "硕士6年Java后端，框架、Kafka、缓存设计、带团队均符合；高并发无量化，Docker仅了解，电商未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.988,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 6,
+     "部分符合": 2,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand09.docx": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "长沙学院 计算机科学与技术 本科",
+        "found": true,
+        "start": 117,
+        "end": 133
+       }
+      ],
+      "reason": "本科学历，专业为计算机科学与技术，属计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2022.10 - 2024.02 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 336,
+        "end": 372
+       },
+       {
+        "text": "2025.07 - 至今 某跨境电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 141,
+        "end": 175
+       }
+      ],
+      "reason": "16+16+16=48个月约4年正式Java后端经历，≥3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发订单服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 250,
+        "end": 299
+       }
+      ],
+      "reason": "工作项目中用Spring Boot开发服务并做拆分与调用治理。"
+     },
+     {
+      "id": "c4",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅写熟悉Oracle，未提及MySQL、Redis及优化或缓存设计。"
+     },
+     {
+      "id": "c5",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "全文无高并发、大流量场景或量化指标描述。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 302,
+        "end": 335
+       }
+      ],
+      "reason": "项目中实际用Kafka搭建数据同步链路，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2025.07 - 至今 某跨境电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 141,
+        "end": 175
+       }
+      ],
+      "reason": "在跨境电商公司有正式工作经历，属电商行业。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领 6 人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 178,
+        "end": 208
+       }
+      ],
+      "reason": "任交易组技术负责人并带领6人团队，超过3人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与项目均未出现Docker、Kubernetes等云原生技术。"
+     }
+    ],
+    "summary": "计算机本科、约4年Java后端，有Spring Boot与Kafka项目、电商技术负责人经历；数据库缓存、高并发、云原生未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.8157,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 6,
+     "部分符合": 0,
+     "不符合": 0,
+     "未提及": 3
+    }
+   }
+  },
+  "cand03.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "武汉软件工程职业学院 计算机应用技术",
+        "found": true,
+        "start": 350,
+        "end": 368
+       }
+      ],
+      "reason": "学历为大专，专业计算机应用技术属计算机类，按尺度为部分符合。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2021.09 - 2024.03 某政务信息化服务商 Java 开发工程师",
+        "found": true,
+        "start": 99,
+        "end": 137
+       },
+       {
+        "text": "2024.05 - 至今 某跨境电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 41
+       }
+      ],
+      "reason": "2021.09-2024.03约2.5年+2024.05-2026.11约2.5年=5年，实习不计。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "精通 Spring Cloud 全家桶",
+        "found": true,
+        "start": 406,
+        "end": 425
+       }
+      ],
+      "reason": "仅技能清单列出Spring Cloud，项目中无使用描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成订单模块的数据存储与读写",
+        "found": true,
+        "start": 44,
+        "end": 75
+       }
+      ],
+      "reason": "仅写使用MySQL/Redis存储读写，无SQL优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "参与公司 618、双 11 大促保障值班",
+        "found": true,
+        "start": 78,
+        "end": 98
+       }
+      ],
+      "reason": "提到大促保障值班，但无QPS等量化指标，开发角色不清。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 441,
+        "end": 465
+       }
+      ],
+      "reason": "仅技能清单写「了解」消息中间件，无项目用途描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.05 - 至今 某跨境电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 41
+       }
+      ],
+      "reason": "现在跨境电商公司任正式高级Java开发工程师。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未写带团队、技术负责人或指导新人经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历技能与项目中均未出现Docker/K8s等云原生技术。"
+     }
+    ],
+    "summary": "5年Java后端、跨境电商在职；计算机大专学历，框架与MQ仅技能清单，云原生与带队未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.6687,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 2,
+     "部分符合": 5,
+     "不符合": 0,
+     "未提及": 2
+    }
+   }
+  },
+  "cand08.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2020.09 - 2024.06 南京邮电大学 电子信息工程 本科",
+        "found": true,
+        "start": 90,
+        "end": 124
+       }
+      ],
+      "reason": "本科学历，专业为电子信息工程，属非计算机类理工科。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某头部电商平台(杭州) Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 165
+       }
+      ],
+      "reason": "2024.11至2026.11共2年Java后端，实习3个月不计入，满2年不足3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发订单服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 168,
+        "end": 217
+       }
+      ],
+      "reason": "工作项目中用Spring Boot开发订单服务并做服务拆分，有具体描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅写熟悉Oracle，未提及MySQL、Redis及SQL优化或缓存设计。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2 万,日订单量 200 万+",
+        "found": true,
+        "start": 220,
+        "end": 262
+       }
+      ],
+      "reason": "本人负责大促压测扩容，有QPS3.2万、日订单200万的量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Kafka 搭建数据同步链路,将业务变更实时同步到搜索与数仓",
+        "found": true,
+        "start": 265,
+        "end": 298
+       }
+      ],
+      "reason": "项目中用Kafka搭建数据同步链路，用途描述具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某头部电商平台(杭州) Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 165
+       }
+      ],
+      "reason": "在头部电商平台任Java开发工程师，属电商行业正式经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未提及带团队、任技术负责人或指导新人的经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 424,
+        "end": 438
+       }
+      ],
+      "reason": "仅在技能清单写了解Docker，无工作中部署运维描述。"
+     }
+    ],
+    "summary": "电子信息工程本科，2年电商Java后端经验，有Spring Boot、Kafka及量化高并发实践；MySQL/Redis与带队未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.7489,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 4,
+     "部分符合": 3,
+     "不符合": 0,
+     "未提及": 2
+    }
+   }
+  },
+  "cand00.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2015.09 - 2019.06 华中科技大学 数据科学与大数据技术 本科",
+        "found": true,
+        "start": 79,
+        "end": 117
+       }
+      ],
+      "reason": "本科学历，数据科学与大数据技术属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.11 - 至今 某跨境电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 123,
+        "end": 157
+       },
+       {
+        "text": "2020.09- 2023.09 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 223,
+        "end": 258
+       }
+      ],
+      "reason": "2020.09-2023.09约3年+2023.11-2026.11约3年，Java后端合计约6年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "基于 Spring Cloud Alibaba 搭建订单中心微服务,拆分为 6 个服务",
+        "found": true,
+        "start": 260,
+        "end": 303
+       }
+      ],
+      "reason": "项目中用Spring Cloud Alibaba搭建订单中心微服务，有具体描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "设计订单详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到97%",
+        "found": true,
+        "start": 321,
+        "end": 360
+       }
+      ],
+      "reason": "有Redis多级缓存设计与击穿治理的具体工作描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "优化订单查询接口,支撑日均5000万次调用,P99延迟<50ms",
+        "found": true,
+        "start": 159,
+        "end": 191
+       }
+      ],
+      "reason": "本人优化接口支撑日均5000万调用，有量化高流量指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ 实现订单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 362,
+        "end": 399
+       }
+      ],
+      "reason": "项目中用RocketMQ做异步通知与削峰，用途明确。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.11 - 至今 某跨境电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 123,
+        "end": 157
+       }
+      ],
+      "reason": "现在跨境电商公司任高级Java开发，属电商正式经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领6 人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 193,
+        "end": 222
+       }
+      ],
+      "reason": "任交易组技术负责人并带领6人团队，超过3人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历技能与项目均未出现Docker或Kubernetes相关内容。"
+     }
+    ],
+    "summary": "计算机类本科，约6年Java后端经验，具备微服务、缓存、消息队列及电商高并发与带队经历，未提云原生。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 1.12,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 8,
+     "部分符合": 0,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand22.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2017.09 - 2021.06 深圳大学 软件工程 本科",
+        "found": true,
+        "start": 90,
+        "end": 120
+       }
+      ],
+      "reason": "软件工程本科学历，属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.11 - 至今 某医疗 SaaS 公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 126,
+        "end": 164
+       },
+       {
+        "text": "2020.11 - 2023.11 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 265,
+        "end": 301
+       }
+      ],
+      "reason": "2020.11-2023.11计3年+2023.11-2026.11计3年=6年，实习不计。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "熟悉 Dubbo 分布式服务框架",
+        "found": true,
+        "start": 433,
+        "end": 449
+       }
+      ],
+      "reason": "未提Spring Boot/Cloud，仅技能清单列Dubbo，无项目描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "对运单表进行索引优化与慢 SQL 治理,核心查询耗时从 800ms 降到 60ms",
+        "found": true,
+        "start": 167,
+        "end": 208
+       }
+      ],
+      "reason": "工作中有索引优化与慢SQL治理的具体成果描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "参与公司 618、双 11 大促保障值班",
+        "found": true,
+        "start": 211,
+        "end": 231
+       }
+      ],
+      "reason": "提到大促保障值班，但无QPS等量化指标，角色不清。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 465,
+        "end": 489
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无项目中使用描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "曾参与某电商客户的订单对账模块外包项目(约 3 个月)",
+        "found": true,
+        "start": 373,
+        "end": 400
+       }
+      ],
+      "reason": "正式经历为医疗SaaS与物流，电商仅为3个月外包项目。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领 6 人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 234,
+        "end": 264
+       }
+      ],
+      "reason": "担任交易组技术负责人并带领6人团队。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现Docker、Kubernetes等云原生技术内容。"
+     }
+    ],
+    "summary": "软件工程本科、6年Java后端，有SQL优化与带6人团队经历；微服务、MQ、云原生缺项目证据。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.8509,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 4,
+     "部分符合": 4,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand23.docx": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2010.09 - 2017.06 深圳大学 计算机科学与技术 硕士",
+        "found": true,
+        "start": 99,
+        "end": 133
+       }
+      ],
+      "reason": "硕士学历，专业为计算机科学与技术，属计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2025.11 - 至今 某制造业集团信息中心 Java 开发工程师",
+        "found": true,
+        "start": 141,
+        "end": 175
+       },
+       {
+        "text": "2023.05 - 2025.11 某电商代运营公司 前端开发工程师",
+        "found": true,
+        "start": 202,
+        "end": 236
+       }
+      ],
+      "reason": "Java后端2025.11至2026.11约1年；前端2.5年及实习不计，不足2年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未出现Spring Boot/Spring Cloud或其他微服务框架。"
+     },
+     {
+      "id": "c4",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅写熟悉Oracle，未提及MySQL、Redis及优化或缓存设计。"
+     },
+     {
+      "id": "c5",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "无高并发、大流量场景或量化指标描述。"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与项目中均未出现任何消息队列。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.05 - 2025.11 某电商代运营公司 前端开发工程师",
+        "found": true,
+        "start": 202,
+        "end": 236
+       },
+       {
+        "text": "曾参与某电商客户的订单对账模块外包项目(约 3 个月)",
+        "found": true,
+        "start": 299,
+        "end": 326
+       }
+      ],
+      "reason": "在电商代运营公司有2.5年正式工作经历，另参与电商外包项目。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "未写明带团队、任技术负责人或指导新人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅泛泛关注云计算，未提及Docker/K8s使用。"
+     }
+    ],
+    "summary": "计算机硕士，Java后端约1年、前端2.5年，有电商行业经历；微服务、缓存、并发、消息队列均未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.2339,
+    "must_fail": [
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 2,
+     "部分符合": 0,
+     "不符合": 1,
+     "未提及": 6
+    }
+   }
+  },
+  "cand14.docx": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2010.09 - 2013.06 广东科学技术职业学院 会计 大专",
+        "found": true,
+        "start": 99,
+        "end": 133
+       }
+      ],
+      "reason": "学历为大专且专业为会计，非计算机类大专及以下。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 141,
+        "end": 172
+       }
+      ],
+      "reason": "2024.11至2026.11共2年Java开发，满2年不满3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "熟悉 Dubbo 分布式服务框架",
+        "found": true,
+        "start": 231,
+        "end": 247
+       }
+      ],
+      "reason": "仅技能清单写熟悉Dubbo，无Spring Boot/Cloud项目描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历只写熟悉Oracle，未提及MySQL、Redis及优化设计。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 175,
+        "end": 196
+       }
+      ],
+      "reason": "提到并发访问与性能排查，但无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历全文未出现任何消息队列相关内容。"
+     },
+     {
+      "id": "c7",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某在线教育公司 Java 开发工程师",
+        "found": true,
+        "start": 141,
+        "end": 172
+       }
+      ],
+      "reason": "唯一工作经历为在线教育行业，无电商零售经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "未提及带团队、技术负责人或指导新人的经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "仅写关注云计算方向，未提及Docker/K8s使用。"
+     }
+    ],
+    "summary": "会计大专学历，2年Java后端经验，仅列Dubbo与Oracle，并发描述无量化，多项核心条件未提及。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.2826,
+    "must_fail": [
+     "本科及以上学历，计算机相关专业"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 0,
+     "部分符合": 3,
+     "不符合": 2,
+     "未提及": 4
+    }
+   }
+  },
+  "cand16.png": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2019.09- 2023.06 浙江工业大学 计算机科学与技术 本科",
+        "found": true,
+        "start": 77,
+        "end": 112
+       }
+      ],
+      "reason": "本科学历，专业为计算机科学与技术，属计算机类。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.07- 至今 某生鲜电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 118,
+        "end": 151
+       },
+       {
+        "text": "2019.08- 2021.12 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 268,
+        "end": 303
+       }
+      ],
+      "reason": "三段Java开发29+28+28=85个月，约7.1年，≥3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历全文未出现Spring Boot/Cloud或其他微服务框架。"
+     },
+     {
+      "id": "c4",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "使用 MySQL 和 Redis 完成订单模块的数据存储与读写",
+        "found": true,
+        "start": 153,
+        "end": 184
+       }
+      ],
+      "reason": "仅写使用MySQL/Redis存储读写，无优化或缓存设计描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 186,
+        "end": 207
+       }
+      ],
+      "reason": "提到并发访问与性能排查，但无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 375,
+        "end": 399
+       }
+      ],
+      "reason": "仅技能清单写「了解」消息中间件，无项目用途描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.07- 至今 某生鲜电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 118,
+        "end": 151
+       }
+      ],
+      "reason": "在生鲜电商公司任高级Java开发工程师，属正式电商经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "未写带团队、技术负责人或指导新人相关内容。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 400,
+        "end": 414
+       }
+      ],
+      "reason": "仅技能清单写了解Docker，无工作部署运维描述。"
+     }
+    ],
+    "summary": "计算机本科、Java开发约7年、有生鲜电商经历；微服务框架与带队未提及，数据库、并发、MQ、Docker均为部分符合。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.6837,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 3,
+     "部分符合": 4,
+     "不符合": 0,
+     "未提及": 2
+    }
+   }
+  },
+  "cand29.docx": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2005.09 - 2008.06 广东科学技术职业学院 会计 大专",
+        "found": true,
+        "start": 90,
+        "end": 124
+       }
+      ],
+      "reason": "学历为大专且专业为会计，属非计算机类大专。"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2025.05 - 至今 某社区团购平台 Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 161
+       },
+       {
+        "text": "2022.11 - 2025.05 某游戏公司 PHP 开发工程师",
+        "found": true,
+        "start": 223,
+        "end": 256
+       }
+      ],
+      "reason": "Java后端2025.05至2026.11约1.5年，此前2.5年为PHP，不足2年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Spring Boot、Spring Cloud",
+        "found": true,
+        "start": 380,
+        "end": 407
+       }
+      ],
+      "reason": "仅技能清单写「了解」，无项目中使用描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "设计订单详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到 97%",
+        "found": true,
+        "start": 276,
+        "end": 316
+       }
+      ],
+      "reason": "工作中有Redis多级缓存设计的具体描述及效果。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "设计订单详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到 97%",
+        "found": true,
+        "start": 276,
+        "end": 316
+       }
+      ],
+      "reason": "涉及缓存击穿等并发场景，但无QPS、流量等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 423,
+        "end": 447
+       }
+      ],
+      "reason": "仅技能清单列出「了解」，无项目用途描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2025.05 - 至今 某社区团购平台 Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 161
+       }
+      ],
+      "reason": "在社区团购平台（零售交易类）有正式任职经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未写带团队、技术负责人或指导新人经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 164,
+        "end": 222
+       }
+      ],
+      "reason": "工作中用Docker/K8s做容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "会计大专学历，Java后端约1.5年，有Redis缓存设计与K8s部署经验，微服务与MQ仅技能层面。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.4596,
+    "must_fail": [
+     "本科及以上学历，计算机相关专业",
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 3,
+     "部分符合": 3,
+     "不符合": 2,
+     "未提及": 1
+    }
+   }
+  },
+  "cand13.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "南京邮电大学",
+        "found": true,
+        "start": 481,
+        "end": 487
+       },
+       {
+        "text": "网络工程 硕士",
+        "found": true,
+        "start": 488,
+        "end": 495
+       }
+      ],
+      "reason": "硕士学历，网络工程属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2019.10 - 2022.02 某政务信息化服务商 Java 开发工程师",
+        "found": true,
+        "start": 230,
+        "end": 268
+       },
+       {
+        "text": "2024.07 - 至今 某在线教育公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 41
+       }
+      ],
+      "reason": "29+28+28=85个月约7年1个月Java后端正式经验（实习不计）。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发账户服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 157,
+        "end": 206
+       }
+      ],
+      "reason": "项目中用Spring Boot开发服务并做拆分与Feign治理。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "设计账户详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到 97%",
+        "found": true,
+        "start": 44,
+        "end": 84
+       }
+      ],
+      "reason": "有Redis多级缓存设计与击穿治理的具体成果描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "参与公司 618、双 11 大促保障值班",
+        "found": true,
+        "start": 209,
+        "end": 229
+       }
+      ],
+      "reason": "仅写大促保障值班，无QPS等量化指标及开发角色。"
+     },
+     {
+      "id": "c6",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "全文未出现Kafka/RocketMQ/RabbitMQ等消息队列。"
+     },
+     {
+      "id": "c7",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2019.10 - 2022.02 某政务信息化服务商 Java 开发工程师",
+        "found": true,
+        "start": 230,
+        "end": 268
+       },
+       {
+        "text": "2024.07 - 至今 某在线教育公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 7,
+        "end": 41
+       }
+      ],
+      "reason": "正式经历为在线教育与政务信息化，无电商零售行业经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "担任交易组技术负责人,带领 6 人团队完成需求排期与代码评审",
+        "found": true,
+        "start": 87,
+        "end": 117
+       }
+      ],
+      "reason": "任交易组技术负责人并带领6人团队。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 581,
+        "end": 595
+       }
+      ],
+      "reason": "仅技能清单写了解Docker，无工作中使用描述。"
+     }
+    ],
+    "summary": "网络工程硕士，约7年Java后端经验，具备Spring Boot、Redis缓存设计与带团队经历；无消息队列与电商行业经验。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 0.8576,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 5,
+     "部分符合": 2,
+     "不符合": 1,
+     "未提及": 1
+    }
+   }
+  },
+  "cand19.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2012.09 - 2015.06 武汉软件工程职业学院 计算机应用技术 大专",
+        "found": true,
+        "start": 90,
+        "end": 129
+       }
+      ],
+      "reason": "计算机类大专学历，未达本科，按尺度为部分符合。"
+     },
+     {
+      "id": "c2",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2025.08 - 至今 某城商行科技子公司 Java 开发工程师",
+        "found": true,
+        "start": 135,
+        "end": 168
+       },
+       {
+        "text": "2024.05 - 2025.08 某制造业集团信息中心 Java 开发工程师",
+        "found": true,
+        "start": 275,
+        "end": 314
+       }
+      ],
+      "reason": "15个月+15个月=30个月约2.5年Java后端，满2年不足3年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "精通 Spring Cloud 全家桶",
+        "found": true,
+        "start": 390,
+        "end": 409
+       }
+      ],
+      "reason": "仅技能清单列出Spring Cloud，项目中无使用描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "设计运单详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到 97%",
+        "found": true,
+        "start": 317,
+        "end": 357
+       }
+      ],
+      "reason": "工作中有Redis多级缓存设计与击穿问题解决的具体描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2 万,日订单量 200 万+",
+        "found": true,
+        "start": 171,
+        "end": 213
+       }
+      ],
+      "reason": "本人负责压测扩容，有QPS3.2万、日订单200万量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 425,
+        "end": 449
+       }
+      ],
+      "reason": "仅技能清单写了解消息队列，无项目用途描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "某城商行科技子公司 Java 开发工程师",
+        "found": true,
+        "start": 148,
+        "end": 168
+       },
+       {
+        "text": "某制造业集团信息中心 Java 开发工程师",
+        "found": true,
+        "start": 293,
+        "end": 314
+       }
+      ],
+      "reason": "两段正式经历为银行科技与制造业，无电商零售行业经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未写带团队、技术负责人或指导新人相关内容。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 216,
+        "end": 274
+       }
+      ],
+      "reason": "工作中用Docker与K8s完成容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "计算机大专、Java后端约2.5年；缓存设计、高并发与云原生有实践，微服务与MQ仅列技能，无电商及带队经历。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.6822,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 3,
+     "部分符合": 4,
+     "不符合": 1,
+     "未提及": 1
+    }
+   }
+  },
+  "cand24.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2016.09- 2020.06 山东大学 网络工程 本科",
+        "found": true,
+        "start": 75,
+        "end": 104
+       }
+      ],
+      "reason": "本科学历，网络工程属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "不符合",
+      "quotes": [
+       {
+        "text": "2025.05- 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 110,
+        "end": 140
+       },
+       {
+        "text": "2022.11 - 2025.05 某游戏公司 PHP 开发工程师",
+        "found": true,
+        "start": 192,
+        "end": 225
+       }
+      ],
+      "reason": "Java后端2025.05至2026.11约1.5年，前2.5年为PHP，不足2年。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发订单服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 142,
+        "end": 191
+       }
+      ],
+      "reason": "工作中用Spring Boot开发订单服务并做服务拆分，有具体描述。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "设计订单详情的 Redis 多级缓存,解决缓存击穿问题,缓存命中率提升到97%",
+        "found": true,
+        "start": 243,
+        "end": 282
+       }
+      ],
+      "reason": "有Redis多级缓存设计并解决击穿问题的具体工作描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "负责大促期间下单链路压测与扩容,支撑峰值 QPS 3.2万,日订单量200万+",
+        "found": true,
+        "start": 284,
+        "end": 323
+       }
+      ],
+      "reason": "本人负责大促压测扩容，有QPS与日订单量量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ实现订单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 325,
+        "end": 361
+       }
+      ],
+      "reason": "项目中用RocketMQ做异步通知与削峰，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2025.05- 至今 某生鲜电商公司 Java 开发工程师",
+        "found": true,
+        "start": 110,
+        "end": 140
+       }
+      ],
+      "reason": "在生鲜电商公司有正式工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历未写带团队、技术负责人或指导新人经历。"
+     },
+     {
+      "id": "c9",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "技能与项目均未出现Docker或Kubernetes。"
+     }
+    ],
+    "summary": "网络工程本科，Java后端约1.5年不足3年；有Spring Boot、缓存设计、高并发与RocketMQ及电商经验。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "C",
+    "score": 0.8426,
+    "must_fail": [
+     "3 年以上 Java 后端开发经验"
+    ],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 6,
+     "部分符合": 0,
+     "不符合": 1,
+     "未提及": 2
+    }
+   }
+  },
+  "cand20.docx": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2021.09 - 2025.06 福州大学 数据科学与大数据技术 本科",
+        "found": true,
+        "start": 90,
+        "end": 126
+       }
+      ],
+      "reason": "本科学历，数据科学与大数据技术属计算机类专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2022.11 - 2024.11 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 228,
+        "end": 264
+       },
+       {
+        "text": "2024.11 - 至今 某生鲜电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 132,
+        "end": 166
+       }
+      ],
+      "reason": "2022.11–2024.11为2年，2024.11–2026.11为2年，合计4年Java后端。"
+     },
+     {
+      "id": "c3",
+      "verdict": "未提及",
+      "quotes": [],
+      "reason": "简历全文未出现Spring Boot/Spring Cloud或其他微服务框架。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "主导订单库分库分表(ShardingSphere,16 库 64 表)方案落地",
+        "found": true,
+        "start": 267,
+        "end": 306
+       }
+      ],
+      "reason": "工作中主导订单库分库分表方案落地，属具体数据库设计经验。"
+     },
+     {
+      "id": "c5",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "系统有一定的并发访问量,参与过性能问题排查",
+        "found": true,
+        "start": 309,
+        "end": 330
+       }
+      ],
+      "reason": "提及并发访问与性能排查，但无QPS等量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Kafka、RabbitMQ 等消息中间件",
+        "found": true,
+        "start": 378,
+        "end": 402
+       }
+      ],
+      "reason": "仅在技能清单写「了解」，无项目中使用描述。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2024.11 - 至今 某生鲜电商公司 高级 Java 开发工程师",
+        "found": true,
+        "start": 132,
+        "end": 166
+       }
+      ],
+      "reason": "在生鲜电商公司有正式任职经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "主导订单库分库分表(ShardingSphere,16 库 64 表)方案落地",
+        "found": true,
+        "start": 267,
+        "end": 306
+       }
+      ],
+      "reason": "主导技术方案落地属模块负责，未写明带团队或任负责人。"
+     },
+     {
+      "id": "c9",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Docker 与 Kubernetes 完成服务容器化部署,编写 Helm Chart 与 CI/CD 流水线",
+        "found": true,
+        "start": 169,
+        "end": 227
+       }
+      ],
+      "reason": "工作中用Docker/K8s完成容器化部署并编写Helm与流水线。"
+     }
+    ],
+    "summary": "本科计算机类、4年Java后端，具备分库分表、K8s与电商经验；Spring未提及，并发与MQ证据偏弱。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "B",
+    "score": 0.7939,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 5,
+     "部分符合": 3,
+     "不符合": 0,
+     "未提及": 1
+    }
+   }
+  },
+  "cand28.pdf": {
+   "result": {
+    "results": [
+     {
+      "id": "c1",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "2021.09 - 2025.06 合肥工业大学 电子信息工程 本科",
+        "found": true,
+        "start": 90,
+        "end": 124
+       }
+      ],
+      "reason": "本科学历，但电子信息工程属非计算机类理工科专业。"
+     },
+     {
+      "id": "c2",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.05 - 至今 某连锁零售集团电商事业部 高级 Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 169
+       },
+       {
+        "text": "2019.11 - 2023.05 某物流科技公司 Java 开发工程师",
+        "found": true,
+        "start": 252,
+        "end": 288
+       }
+      ],
+      "reason": "2019.11-2023.05约3.5年+2023.05-2026.11约3.5年=7年，实习不计。"
+     },
+     {
+      "id": "c3",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 Spring Boot 开发订单服务的核心接口,负责服务拆分与 OpenFeign 调用治理",
+        "found": true,
+        "start": 291,
+        "end": 340
+       }
+      ],
+      "reason": "工作项目中用Spring Boot开发服务并做服务拆分治理。"
+     },
+     {
+      "id": "c4",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "主导订单库分库分表(ShardingSphere,16 库 64 表)方案落地",
+        "found": true,
+        "start": 172,
+        "end": 211
+       }
+      ],
+      "reason": "有主导订单库分库分表方案落地的具体工作描述。"
+     },
+     {
+      "id": "c5",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "优化订单查询接口,支撑日均 5000 万次调用,P99 延迟 < 50ms",
+        "found": true,
+        "start": 214,
+        "end": 251
+       }
+      ],
+      "reason": "本人优化接口，日均5000万调用、P99<50ms为量化指标。"
+     },
+     {
+      "id": "c6",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "使用 RocketMQ 实现订单状态变更的异步通知与削峰,处理消息积压问题",
+        "found": true,
+        "start": 343,
+        "end": 380
+       }
+      ],
+      "reason": "项目中用RocketMQ做异步通知与削峰，用途具体。"
+     },
+     {
+      "id": "c7",
+      "verdict": "符合",
+      "quotes": [
+       {
+        "text": "2023.05 - 至今 某连锁零售集团电商事业部 高级 Java 开发工程师",
+        "found": true,
+        "start": 130,
+        "end": 169
+       }
+      ],
+      "reason": "在零售集团电商事业部有正式工作经历。"
+     },
+     {
+      "id": "c8",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "指导 2 名新入职同事熟悉业务代码",
+        "found": true,
+        "start": 383,
+        "end": 400
+       }
+      ],
+      "reason": "仅指导2名新人，未写明担任组长或带3人以上团队。"
+     },
+     {
+      "id": "c9",
+      "verdict": "部分符合",
+      "quotes": [
+       {
+        "text": "了解 Docker 基本使用",
+        "found": true,
+        "start": 527,
+        "end": 541
+       }
+      ],
+      "reason": "仅技能清单写了解Docker，无工作中部署运维描述。"
+     }
+    ],
+    "summary": "本科电子信息工程，约7年Java后端经验，具备微服务、分库分表、高并发与RocketMQ实践及电商经历。",
+    "injection": []
+   },
+   "assessment": {
+    "tier": "A",
+    "score": 1.018,
+    "must_fail": [],
+    "must_unknown": [],
+    "must_verify": [],
+    "counts": {
+     "符合": 6,
+     "部分符合": 3,
+     "不符合": 0,
+     "未提及": 0
+    }
+   }
+  }
+ }
+}

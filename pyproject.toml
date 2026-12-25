@@ -1,0 +1,20 @@
+[project]
+name = "jianpin"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx>=0.28.1",
+    # macOS Vision OCR is optional. Keeping it platform-specific lets the
+    # production Linux image install the application without PyObjC.
+    "ocrmac>=1.0.1; sys_platform == 'darwin'",
+    "openpyxl>=3.1.5",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.1",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "reportlab>=5.1.0",
+    "uvicorn[standard]>=0.54.0",
+]

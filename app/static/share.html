@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>候选人推荐 · 请反馈</title>
+<link rel="stylesheet" href="/static/app.css?v=8">
+<style>
+body{display:block;height:auto;background:var(--bg)}
+.wrap{max-width:1180px;margin:0 auto;padding:40px 24px 80px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:28px}
+.hd h1{font-size:24px;font-weight:600;margin-top:6px}
+.cand{background:#fff;border-radius:14px;margin-bottom:24px;overflow:hidden}
+.ch{display:flex;align-items:center;gap:14px;padding:22px 28px;border-bottom:1px solid var(--line)}
+.ch .av{width:40px;height:40px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.ch h2{font-size:18px}
+.bg{padding:14px 28px 0;display:grid;gap:4px;color:var(--ink2);font-size:13px}
+.cb{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:0}
+.cb.nodoc{grid-template-columns:1fr}
+.docs{background:var(--bg);padding:24px;max-height:900px;overflow:auto}
+.ev-l{padding:20px 28px;max-height:900px;overflow:auto}
+.cb.nodoc .ev-l{max-height:none}
+.it{padding:14px 0;border-bottom:1px solid var(--line)}
+.it:last-child{border-bottom:0}
+.it-t{display:flex;gap:10px;align-items:flex-start}
+.it .why{margin-top:6px;font-size:13px;color:var(--ink3)}
+details summary{cursor:pointer;color:var(--ink2);font-size:13px;margin-top:14px}
+pre.cv{white-space:pre-wrap;font:13px/1.8 var(--sans);background:var(--bg);padding:16px 20px;border-radius:8px;max-height:520px;overflow:auto}
+.act{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:18px 28px;border-top:1px solid var(--line);background:var(--soft)}
+.act input{flex:1;min-width:220px}
+.act button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.err{background:#fff;padding:60px;text-align:center;border-radius:14px;color:var(--ink2)}
+@media (max-width:900px){.cb{grid-template-columns:1fr}.docs,.ev-l{max-height:none}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><div class="err">加载中……</div></div>
+<div id="toast" class="toast" hidden></div>
+<script>
+"use strict";
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const token = location.pathname.split("/").pop();
+const LABEL = {pass: "通过，约面试", hold: "待定", reject: "不合适"};
+const TYPES = {must: "硬性条件", core: "核心技能", bonus: "加分项"};
+const LV = {独立负责: "符合", 做过: "符合", 协助: "部分符合", 同岗: "符合", 相近: "部分符合", 转行: "不符合", 可核验: "符合", 有结果: "符合", 有动作: "部分符合", 无: "未提及"};
+function toast(m) { const t = $("#toast"); t.textContent = m; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2600); }
+
+function item(c, title, sub, x) {
+  const v = x?.verdict || x?.level || "未提及";
+  return `<div class="it" data-c="${esc(c)}"><div class="it-t"><span class="pill p-${LV[v] || v}">${esc(v)}</span><div><b>${esc(title)}</b>
+    ${sub ? `<span class="small faint">　${esc(sub)}</span>` : ""}</div></div>
+    ${(x?.quotes || []).filter(q => q.found !== false).map(q => `<div class="qt" data-c="${esc(c)}">「${esc(q.text)}」</div>`).join("")}
+    ${x?.reason ? `<div class="why">${esc(x.reason)}</div>` : ""}</div>`;
+}
+
+async function load() {
+  const r = await fetch(`/api/share/${token}`);
+  if (!r.ok) { $("#app").innerHTML = `<div class="err">${esc((await r.json().catch(() => ({}))).detail || "链接无效")}</div>`; return; }
+  const d = await r.json();
+  const left = Math.max(0, Math.ceil((d.created + d.days * 86400 - Date.now() / 1000) / 86400));
+  $("#app").innerHTML = `
+    <div class="hd"><div><div class="muted">${esc(d.company || "HR")} 推荐了 ${d.resumes.length} 位候选人，请看完后逐一反馈</div><h1>${esc(d.job.title)}</h1></div>
+      <div class="small faint" style="text-align:right">${left} 天后失效 · 无需登录</div></div>
+    ${d.note ? `<div class="notice" style="background:#fff;margin-bottom:24px">HR 留言：${esc(d.note)}</div>` : ""}
+    ${d.resumes.map(x => {
+      const res = x.result || {}, i = x.info || {}, by = Object.fromEntries((res.results || []).map(y => [y.id, y]));
+      const name = i.name || `候选人 ${x.seq}`, pages = x.pages || [];
+      const bg = [[i.company, i.title].filter(Boolean).join(" · ") + (i.work_time ? `　${i.work_time}` : ""),
+        [i.school, i.major, i.degree].filter(Boolean).join(" · ")].filter(s => s.trim());
+      const evs = (d.job.tasks || []).filter(() => res.tasks).map(t => item(t.id, "经验对口：" + t.text, "", res.tasks.find(y => y.id === t.id) || {level: "无"})).join("") + (res.fit ? item("fit", "经验对口", "", res.fit) : "") + (res.achievement ? item("ach", "成果", "", res.achievement) : "") +
+        ["must", "core", "bonus"].map(t => d.job.criteria.filter(c => c.type === t).map(c => item(c.id, c.text, TYPES[t], by[c.id])).join("")).join("");
+      return `<div class="cand" data-id="${x.id}">
+        <div class="ch"><span class="av">${esc(name.slice(0, 1))}</span><div><h2>${esc(name)}</h2>
+          <div class="small muted">${esc([i.years != null && i.years !== "" ? `${i.years}年经验` : "", i.degree, i.city].filter(Boolean).join(" · "))}</div></div>
+          <span class="grow"></span><span class="st">${x.hm_verdict ? `<span class="chip ${x.hm_verdict === "pass" ? "ok" : x.hm_verdict === "reject" ? "bad" : ""}">已反馈：${LABEL[x.hm_verdict]}</span>` : ""}</span></div>
+        ${bg.length && !pages.length ? `<div class="bg">${bg.map(s => `<div>${esc(s)}</div>`).join("")}</div>` : ""}
+        <div class="cb ${pages.length ? "" : "nodoc"}">
+          ${pages.length ? `<div class="docs">${pages.map((pg, n) => `<div class="pg" style="aspect-ratio:${pg.w}/${pg.h}"><img loading="lazy" alt="第 ${n + 1} 页" src="/api/share/${token}/${x.id}/page/${n + 1}.png">
+            ${(x.marks || []).filter(m => m.page === n).map(m => m.rects.map(([x0, y0, x1, y1]) => `<i class="mk" data-c="${esc(m.c)}" style="left:${x0}%;top:${y0}%;width:${x1 - x0}%;height:${y1 - y0}%"></i>`).join("")).join("")}</div>`).join("")}</div>` : ""}
+          <div class="ev-l">${res.summary ? `<p class="muted" style="margin-bottom:8px">${esc(res.summary)}</p>` : ""}
+            <h3 style="margin:12px 0 4px">AI 逐条比对</h3><p class="small faint">每条都引用了简历原文，仅供参考，由您判断</p>${evs}
+            ${!pages.length && x.text ? `<details><summary>查看简历全文（联系方式已隐去）</summary><pre class="cv">${esc(x.text)}</pre></details>` : ""}</div></div>
+        <div class="act">
+          ${["pass", "hold", "reject"].map(v => `<button data-v="${v}" class="${x.hm_verdict === v ? "on" : ""}">${LABEL[v]}</button>`).join("")}
+          <input placeholder="备注，选「不合适」时必填" value="${esc(x.hm_note || "")}" maxlength="300"></div></div>`;
+    }).join("")}`;
+  $$(".cand").forEach(card => {
+    const hot = (c, on) => $$(`.mk[data-c="${CSS.escape(c)}"]`, card).forEach(m => m.classList.toggle("hot", on));
+    $$(".qt[data-c]", card).forEach(q => {
+      q.onmouseenter = () => hot(q.dataset.c, true); q.onmouseleave = () => hot(q.dataset.c, false);
+      q.onclick = () => $(`.mk[data-c="${CSS.escape(q.dataset.c)}"]`, card)?.scrollIntoView({behavior: "smooth", block: "center"});
+    });
+    $$("button[data-v]", card).forEach(b => b.onclick = async () => {
+      const inp = $("input", card), note = inp.value.trim();
+      if (b.dataset.v === "reject" && !note) { inp.focus(); toast("请简单写一下不合适的原因"); return; }
+      const r = await fetch(`/api/share/${token}/feedback`, {method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({resume_id: card.dataset.id, verdict: b.dataset.v, note})});
+      if (!r.ok) { toast((await r.json().catch(() => ({}))).detail || "提交失败"); return; }
+      $$("button[data-v]", card).forEach(x => x.classList.toggle("on", x === b));
+      const v = b.dataset.v;
+      $(".st", card).innerHTML = `<span class="chip ${v === "pass" ? "ok" : v === "reject" ? "bad" : ""}">已反馈：${LABEL[v]}</span>`;
+      toast("已提交，HR 会收到通知");
+    });
+  });
+}
+load();
+</script>
+</body>
+</html>

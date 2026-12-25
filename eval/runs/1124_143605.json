@@ -1,0 +1,118 @@
+{
+ "report": {
+  "time": "2026-11-24 14:28",
+  "mock": false,
+  "model": "qwen4-max",
+  "n": 30,
+  "note": "R7 并发 16（为 600 份提速），含 trust_env=False",
+  "run1_sec": 464.0,
+  "run1": {
+   "done": 0,
+   "failed": 30,
+   "quote_found": null,
+   "quotes": 0,
+   "item_acc": null,
+   "pairwise_vs_truth": null,
+   "tier_exact_vs_truth": null,
+   "confusion": {}
+  },
+  "usage": {
+   "calls": 0,
+   "failures": 180,
+   "prompt_tokens": 0,
+   "completion_tokens": 0
+  }
+ },
+ "run1": {
+  "cand09.docx": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand04.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand05.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand01.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand02.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand14.docx": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand28.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand25.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand13.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand03.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand16.png": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand26.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand10.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand22.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand12.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand24.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand20.docx": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand29.docx": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand17.png": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand07.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand21.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand23.docx": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand19.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand00.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand08.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand11.png": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand15.png": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand18.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand27.pdf": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  },
+  "cand06.docx": {
+   "error": "[Errno 8] nodename nor servname provided, or not known"
+  }
+ }
+}

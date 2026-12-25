@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: jianpin
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: BACKUP_API_KEY
+        sync: false
+      - key: BACKUP_BASE_URL
+        value: https://dashscope.aliyuncs.com/compatible-mode/v1
+      - key: BACKUP_MODEL
+        value: qwen4-max
+      - key: KIMI_API_KEY
+        sync: false
+      - key: KIMI_BASE_URL
+        value: https://api.moonshot.cn/v1
+      - key: KIMI_MODEL
+        value: kimi-k3
+      - key: LLM_ORDER
+        value: backup,kimi
+      - key: LLM_THINKING
+        value: "1"
+      - key: LLM_THINKING_BUDGET
+        value: "1024"
+      - key: LLM_CONCURRENCY
+        value: "4"
+      - key: JIANPIN_DEMO_USER
+        sync: false
+      - key: JIANPIN_DEMO_PASSWORD
+        sync: false
