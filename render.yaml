@@ -28,6 +28,6 @@ services:
       - key: LLM_CONCURRENCY
         value: "4"
       - key: JIANPIN_DEMO_USER
-        sync: false
+        value: admin
       - key: JIANPIN_DEMO_PASSWORD
-        sync: false
+        value: jianpin2026
